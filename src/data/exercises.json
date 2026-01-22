@@ -1,0 +1,442 @@
+[
+  {
+    "id": "band-pull-apart",
+    "name": "Band Pull-Aparts",
+    "category": "resistance-band",
+    "subcategory": "Upper Body",
+    "description": "An excellent exercise for strengthening the rear deltoids and upper back muscles, improving posture and shoulder stability.",
+    "instructions": [
+      "Hold the band with both hands at shoulder width, arms extended in front at shoulder height",
+      "Keep your arms straight and pull the band apart by squeezing your shoulder blades together",
+      "Continue until the band touches your chest",
+      "Slowly return to the starting position with control",
+      "Repeat for the desired number of repetitions"
+    ],
+    "primaryMuscles": ["shoulders", "back"],
+    "secondaryMuscles": ["traps"],
+    "muscleEducation": "The rear deltoids are often neglected but crucial for balanced shoulder development. Strong rear delts help prevent the rounded shoulder posture common from desk work and improve your pressing strength.",
+    "difficulty": "beginner",
+    "equipment": "Light to Medium Resistance Band",
+    "imageUrl": "exercises/band-pull-apart.png"
+  },
+  {
+    "id": "band-rows",
+    "name": "Seated Band Rows",
+    "category": "resistance-band",
+    "subcategory": "Upper Body",
+    "description": "A compound pulling exercise that targets the entire back musculature while also engaging the biceps.",
+    "instructions": [
+      "Sit on the floor with legs extended and loop the band around your feet",
+      "Hold the band handles or ends with both hands, arms extended",
+      "Sit tall with a neutral spine and slight lean back",
+      "Pull the band towards your lower chest, squeezing shoulder blades together",
+      "Slowly extend arms back to starting position"
+    ],
+    "primaryMuscles": ["back", "lats"],
+    "secondaryMuscles": ["biceps", "shoulders"],
+    "muscleEducation": "The latissimus dorsi (lats) are the largest muscles in your back. Strong lats improve pulling strength, protect your spine, and create the coveted V-taper physique.",
+    "difficulty": "beginner",
+    "equipment": "Medium Resistance Band",
+    "imageUrl": "exercises/band-rows.png"
+  },
+  {
+    "id": "band-chest-press",
+    "name": "Band Chest Press",
+    "category": "resistance-band",
+    "subcategory": "Upper Body",
+    "description": "An effective pushing exercise that mimics the bench press motion while standing, building chest and tricep strength.",
+    "instructions": [
+      "Loop the band around a sturdy anchor point at chest height behind you",
+      "Grab the handles and step forward until there's tension in the band",
+      "Start with hands at chest level, elbows bent at 90 degrees",
+      "Press forward until arms are fully extended",
+      "Slowly return to the starting position"
+    ],
+    "primaryMuscles": ["chest"],
+    "secondaryMuscles": ["shoulders", "triceps"],
+    "muscleEducation": "The pectoralis major is the primary chest muscle responsible for pushing movements. Building chest strength improves functional pushing power and supports shoulder joint stability.",
+    "difficulty": "beginner",
+    "equipment": "Medium to Heavy Resistance Band",
+    "imageUrl": "exercises/band-chest-press.png"
+  },
+  {
+    "id": "band-squats",
+    "name": "Band Squats",
+    "category": "resistance-band",
+    "subcategory": "Lower Body",
+    "description": "A fundamental lower body exercise enhanced with band resistance for added challenge throughout the movement.",
+    "instructions": [
+      "Stand on the band with feet shoulder-width apart",
+      "Hold the handles at shoulder height, palms facing forward",
+      "Push your hips back and bend knees to lower into a squat",
+      "Keep chest up and knees tracking over toes",
+      "Drive through heels to stand back up against band resistance"
+    ],
+    "primaryMuscles": ["quads", "glutes"],
+    "secondaryMuscles": ["hamstrings", "abs"],
+    "muscleEducation": "The quadriceps are the four muscles at the front of your thigh. Strong quads are essential for walking, running, jumping, and knee stability. They're also key for athletic performance.",
+    "difficulty": "beginner",
+    "equipment": "Heavy Resistance Band",
+    "imageUrl": "exercises/band-squats.png"
+  },
+  {
+    "id": "band-deadlifts",
+    "name": "Band Deadlifts",
+    "category": "resistance-band",
+    "subcategory": "Lower Body",
+    "description": "A hip-hinge movement that targets the posterior chain - glutes, hamstrings, and lower back.",
+    "instructions": [
+      "Stand on the center of the band with feet hip-width apart",
+      "Hold the handles with arms hanging straight down",
+      "Hinge at the hips, pushing them back while maintaining a flat back",
+      "Lower until you feel a stretch in your hamstrings",
+      "Drive hips forward and squeeze glutes to return to standing"
+    ],
+    "primaryMuscles": ["hamstrings", "glutes"],
+    "secondaryMuscles": ["back", "abs"],
+    "muscleEducation": "The hamstrings run along the back of your thighs and are crucial for hip extension and knee flexion. Strong hamstrings prevent injuries, improve running speed, and balance out quad-dominant legs.",
+    "difficulty": "intermediate",
+    "equipment": "Heavy Resistance Band",
+    "imageUrl": "exercises/band-deadlifts.png"
+  },
+  {
+    "id": "band-lunges",
+    "name": "Band Lunges",
+    "category": "resistance-band",
+    "subcategory": "Lower Body",
+    "description": "A unilateral exercise that builds leg strength, balance, and addresses muscle imbalances between legs.",
+    "instructions": [
+      "Stand on the band with your front foot, holding handles at shoulders",
+      "Take a large step back with your other foot",
+      "Lower your back knee toward the ground, keeping front knee over ankle",
+      "Push through your front heel to return to starting position",
+      "Complete all reps on one leg before switching"
+    ],
+    "primaryMuscles": ["quads", "glutes"],
+    "secondaryMuscles": ["hamstrings", "calves"],
+    "muscleEducation": "The gluteus maximus is the largest muscle in your body. Strong glutes improve posture, reduce lower back pain, enhance athletic performance, and support hip stability.",
+    "difficulty": "intermediate",
+    "equipment": "Medium Resistance Band",
+    "imageUrl": "exercises/band-lunges.png"
+  },
+  {
+    "id": "band-bicep-curls",
+    "name": "Band Bicep Curls",
+    "category": "resistance-band",
+    "subcategory": "Arms",
+    "description": "An isolation exercise targeting the biceps with constant tension throughout the range of motion.",
+    "instructions": [
+      "Stand on the band with feet shoulder-width apart",
+      "Hold handles with palms facing forward, arms at sides",
+      "Keep elbows pinned to your sides throughout",
+      "Curl the handles up toward your shoulders",
+      "Lower slowly with control to the starting position"
+    ],
+    "primaryMuscles": ["biceps"],
+    "secondaryMuscles": ["forearms"],
+    "muscleEducation": "The biceps brachii has two heads and is responsible for elbow flexion and forearm supination. Strong biceps improve pulling strength and are essential for everyday lifting tasks.",
+    "difficulty": "beginner",
+    "equipment": "Light to Medium Resistance Band",
+    "imageUrl": "exercises/band-bicep-curls.png"
+  },
+  {
+    "id": "band-tricep-extensions",
+    "name": "Band Tricep Extensions",
+    "category": "resistance-band",
+    "subcategory": "Arms",
+    "description": "An overhead isolation movement that targets all three heads of the triceps muscle.",
+    "instructions": [
+      "Stand on one end of the band and hold the other end with both hands",
+      "Raise your arms overhead with elbows pointing forward",
+      "Keep upper arms stationary, only moving at the elbow",
+      "Extend your arms fully overhead against the band tension",
+      "Lower back down with control"
+    ],
+    "primaryMuscles": ["triceps"],
+    "secondaryMuscles": ["shoulders"],
+    "muscleEducation": "The triceps make up about two-thirds of your upper arm mass. Strong triceps are essential for any pushing movement and contribute significantly to arm aesthetics and functional strength.",
+    "difficulty": "beginner",
+    "equipment": "Light to Medium Resistance Band",
+    "imageUrl": "exercises/band-tricep-extensions.png"
+  },
+  {
+    "id": "band-lateral-raises",
+    "name": "Band Lateral Raises",
+    "category": "resistance-band",
+    "subcategory": "Upper Body",
+    "description": "An isolation exercise for the lateral deltoids that builds shoulder width and definition.",
+    "instructions": [
+      "Stand on the band with feet together",
+      "Hold handles at your sides with slight elbow bend",
+      "Raise arms out to the sides until parallel with floor",
+      "Keep a slight bend in elbows throughout",
+      "Lower slowly back to starting position"
+    ],
+    "primaryMuscles": ["shoulders"],
+    "secondaryMuscles": ["traps"],
+    "muscleEducation": "The lateral deltoid is the middle portion of the shoulder muscle. Developed lateral delts create broader shoulders and improve the overall V-taper appearance of the upper body.",
+    "difficulty": "beginner",
+    "equipment": "Light Resistance Band",
+    "imageUrl": "exercises/band-lateral-raises.png"
+  },
+  {
+    "id": "band-core-rotation",
+    "name": "Band Core Rotations",
+    "category": "resistance-band",
+    "subcategory": "Core",
+    "description": "A rotational core exercise that strengthens the obliques and improves rotational power for sports.",
+    "instructions": [
+      "Anchor the band at chest height to your side",
+      "Stand sideways to the anchor, holding the handle with both hands",
+      "Arms extended in front of chest, feet shoulder-width apart",
+      "Rotate your torso away from the anchor point",
+      "Return with control and repeat before switching sides"
+    ],
+    "primaryMuscles": ["obliques", "abs"],
+    "secondaryMuscles": ["shoulders", "back"],
+    "muscleEducation": "The obliques are the muscles on the sides of your core. They're essential for rotational movements, lateral flexion, and core stability. Strong obliques protect your spine during twisting motions.",
+    "difficulty": "intermediate",
+    "equipment": "Medium Resistance Band",
+    "imageUrl": "exercises/band-core-rotation.png"
+  },
+  {
+    "id": "jab",
+    "name": "Jab",
+    "category": "boxing",
+    "subcategory": "Punches",
+    "description": "The most fundamental punch in boxing - a quick, straight punch from your lead hand used to set up combinations.",
+    "instructions": [
+      "Start in boxing stance: lead foot forward, hands up protecting chin",
+      "Extend your lead hand straight out toward target",
+      "Rotate your fist so palm faces down at full extension",
+      "Keep rear hand up protecting your chin",
+      "Snap the punch back quickly to guard position"
+    ],
+    "primaryMuscles": ["shoulders", "chest"],
+    "secondaryMuscles": ["triceps", "abs"],
+    "muscleEducation": "The jab primarily uses the anterior deltoid and pectoralis muscles. It also engages your core for stability and power transfer. A good jab builds shoulder endurance and hand speed.",
+    "difficulty": "beginner",
+    "equipment": "None (optional: boxing gloves)",
+    "imageUrl": "exercises/jab.png"
+  },
+  {
+    "id": "cross",
+    "name": "Cross (Straight Right/Left)",
+    "category": "boxing",
+    "subcategory": "Punches",
+    "description": "A powerful straight punch thrown with the rear hand, generating force from hip rotation.",
+    "instructions": [
+      "Start in boxing stance with hands up",
+      "Pivot on your rear foot, rotating hips and shoulders toward target",
+      "Extend rear hand straight out, rotating fist palm-down",
+      "Keep lead hand up protecting your chin",
+      "Return to stance quickly, resetting your guard"
+    ],
+    "primaryMuscles": ["chest", "shoulders"],
+    "secondaryMuscles": ["triceps", "obliques", "glutes"],
+    "muscleEducation": "The cross generates power from the ground up - through the legs, hips, core, and finally the arm. It's a full-body movement that builds rotational power and hip explosiveness.",
+    "difficulty": "beginner",
+    "equipment": "None (optional: boxing gloves)",
+    "imageUrl": "exercises/cross.png"
+  },
+  {
+    "id": "hook",
+    "name": "Hook",
+    "category": "boxing",
+    "subcategory": "Punches",
+    "description": "A powerful circular punch targeting the side of an opponent's head or body.",
+    "instructions": [
+      "Start in boxing stance, hands protecting chin",
+      "Rotate on the ball of your lead foot, turning your hip",
+      "Swing lead arm in a horizontal arc, elbow bent at 90 degrees",
+      "Keep your elbow at shoulder height throughout",
+      "Rotate back and reset to guard position"
+    ],
+    "primaryMuscles": ["shoulders", "obliques"],
+    "secondaryMuscles": ["chest", "biceps", "abs"],
+    "muscleEducation": "Hooks heavily engage the obliques and require significant core rotation. They also work the shoulder muscles through a different range of motion than straight punches, building well-rounded upper body strength.",
+    "difficulty": "intermediate",
+    "equipment": "None (optional: boxing gloves)",
+    "imageUrl": "exercises/hook.png"
+  },
+  {
+    "id": "uppercut",
+    "name": "Uppercut",
+    "category": "boxing",
+    "subcategory": "Punches",
+    "description": "A vertical punch thrown upward targeting the opponent's chin or body.",
+    "instructions": [
+      "Start in boxing stance with hands up",
+      "Dip slightly by bending your knees",
+      "Drive upward through your legs as you rotate your hip",
+      "Throw a vertical punch with palm facing you",
+      "Keep opposite hand protecting your chin"
+    ],
+    "primaryMuscles": ["shoulders", "biceps"],
+    "secondaryMuscles": ["abs", "quads", "glutes"],
+    "muscleEducation": "Uppercuts engage the legs and core to generate upward force. They uniquely work the biceps in a punching motion and build explosive leg drive that transfers to many athletic movements.",
+    "difficulty": "intermediate",
+    "equipment": "None (optional: boxing gloves)",
+    "imageUrl": "exercises/uppercut.png"
+  },
+  {
+    "id": "jab-cross-combo",
+    "name": "Jab-Cross Combination",
+    "category": "boxing",
+    "subcategory": "Combinations",
+    "description": "The fundamental 1-2 combination that forms the basis of all boxing offense.",
+    "instructions": [
+      "Start in boxing stance, hands up",
+      "Throw a quick jab with your lead hand",
+      "Immediately follow with a cross from your rear hand",
+      "Rotate your hips fully with the cross for power",
+      "Return both hands to guard position quickly"
+    ],
+    "primaryMuscles": ["shoulders", "chest"],
+    "secondaryMuscles": ["triceps", "obliques", "abs"],
+    "muscleEducation": "Combinations build cardiovascular endurance while strengthening multiple muscle groups in sequence. The 1-2 develops coordination, timing, and the ability to chain movements together efficiently.",
+    "difficulty": "beginner",
+    "equipment": "None (optional: boxing gloves)",
+    "imageUrl": "exercises/jab-cross-combo.png"
+  },
+  {
+    "id": "jab-cross-hook",
+    "name": "Jab-Cross-Hook Combination",
+    "category": "boxing",
+    "subcategory": "Combinations",
+    "description": "A three-punch combination adding a powerful hook to the basic 1-2.",
+    "instructions": [
+      "Start in boxing stance",
+      "Throw a jab with your lead hand",
+      "Follow immediately with a cross",
+      "Pivot and throw a lead hook",
+      "Reset to guard position"
+    ],
+    "primaryMuscles": ["shoulders", "chest", "obliques"],
+    "secondaryMuscles": ["triceps", "biceps", "abs"],
+    "muscleEducation": "Adding the hook engages the obliques more intensely and requires quick directional changes. This builds rotational endurance and teaches your body to flow between different movement patterns.",
+    "difficulty": "intermediate",
+    "equipment": "None (optional: boxing gloves)",
+    "imageUrl": "exercises/jab-cross-hook.png"
+  },
+  {
+    "id": "shadow-boxing-basic",
+    "name": "Basic Shadow Boxing",
+    "category": "boxing",
+    "subcategory": "Cardio",
+    "description": "A full-body cardio workout practicing boxing techniques without equipment.",
+    "instructions": [
+      "Stand in boxing stance, light on your feet",
+      "Move around the space, maintaining your stance",
+      "Throw combinations: jabs, crosses, hooks, uppercuts",
+      "Include defensive movements: slips, rolls, blocks",
+      "Keep moving continuously for the set duration"
+    ],
+    "primaryMuscles": ["shoulders", "chest", "abs"],
+    "secondaryMuscles": ["quads", "calves", "back"],
+    "muscleEducation": "Shadow boxing is a complete workout that builds muscle endurance throughout the entire body. It elevates heart rate, improves coordination, and allows you to practice technique while burning significant calories.",
+    "difficulty": "beginner",
+    "equipment": "None",
+    "imageUrl": "exercises/shadow-boxing.png"
+  },
+  {
+    "id": "boxing-footwork-drills",
+    "name": "Boxing Footwork Drills",
+    "category": "boxing",
+    "subcategory": "Footwork",
+    "description": "Essential movement patterns for maintaining balance, creating angles, and moving efficiently.",
+    "instructions": [
+      "Start in boxing stance",
+      "Practice step-drag: lead foot steps, rear foot drags to follow",
+      "Move forward, backward, left, and right using this pattern",
+      "Add pivots: plant lead foot and rotate 45-90 degrees",
+      "Combine with punches while moving"
+    ],
+    "primaryMuscles": ["calves", "quads"],
+    "secondaryMuscles": ["glutes", "hamstrings", "abs"],
+    "muscleEducation": "Good footwork starts with strong calves and quads. These muscles allow for quick direction changes and maintaining a stable base. Boxing footwork builds ankle stability and lower leg endurance.",
+    "difficulty": "beginner",
+    "equipment": "None",
+    "imageUrl": "exercises/boxing-footwork.png"
+  },
+  {
+    "id": "slip-and-roll",
+    "name": "Slips and Rolls",
+    "category": "boxing",
+    "subcategory": "Defense",
+    "description": "Defensive head movements that build core strength and body awareness.",
+    "instructions": [
+      "Start in boxing stance, hands up",
+      "For slips: bend at waist and knees, moving head to the side",
+      "For rolls: bend knees and rotate torso in a U-shaped motion",
+      "Keep eyes on imaginary opponent",
+      "Return to center and repeat alternating sides"
+    ],
+    "primaryMuscles": ["abs", "obliques"],
+    "secondaryMuscles": ["quads", "back", "hamstrings"],
+    "muscleEducation": "Defensive movements require exceptional core control. Slips and rolls strengthen the entire midsection while building body awareness and the ability to move efficiently under fatigue.",
+    "difficulty": "intermediate",
+    "equipment": "None",
+    "imageUrl": "exercises/slip-roll.png"
+  },
+  {
+    "id": "band-face-pulls",
+    "name": "Band Face Pulls",
+    "category": "resistance-band",
+    "subcategory": "Upper Body",
+    "description": "An excellent exercise for shoulder health and posture, targeting the rear deltoids and upper back.",
+    "instructions": [
+      "Anchor the band at face height",
+      "Grip with both hands, palms facing each other",
+      "Pull the band toward your face, separating hands",
+      "Squeeze shoulder blades together at the end",
+      "Return slowly to the starting position"
+    ],
+    "primaryMuscles": ["shoulders", "back"],
+    "secondaryMuscles": ["traps", "biceps"],
+    "muscleEducation": "Face pulls target the often-neglected external rotators and rear deltoids. This exercise is crucial for shoulder health, especially if you do a lot of pressing movements. It helps prevent shoulder injuries and improves posture.",
+    "difficulty": "beginner",
+    "equipment": "Light to Medium Resistance Band",
+    "imageUrl": "exercises/band-face-pulls.png"
+  },
+  {
+    "id": "band-glute-bridge",
+    "name": "Band Glute Bridge",
+    "category": "resistance-band",
+    "subcategory": "Lower Body",
+    "description": "A glute activation exercise with added band resistance for increased muscle engagement.",
+    "instructions": [
+      "Lie on your back with knees bent, feet flat on floor",
+      "Place band just above your knees",
+      "Push knees out against the band tension",
+      "Lift hips toward ceiling, squeezing glutes at top",
+      "Lower with control and repeat"
+    ],
+    "primaryMuscles": ["glutes"],
+    "secondaryMuscles": ["hamstrings", "abs"],
+    "muscleEducation": "The gluteus medius (side glute) is activated by pushing against the band. This muscle is crucial for hip stability, preventing knee cave during squats, and reducing injury risk during running and jumping.",
+    "difficulty": "beginner",
+    "equipment": "Light Resistance Band (loop)",
+    "imageUrl": "exercises/band-glute-bridge.png"
+  },
+  {
+    "id": "band-pallof-press",
+    "name": "Band Pallof Press",
+    "category": "resistance-band",
+    "subcategory": "Core",
+    "description": "An anti-rotation core exercise that builds stability and protects the lower back.",
+    "instructions": [
+      "Anchor band at chest height to your side",
+      "Hold handle with both hands at chest",
+      "Stand perpendicular to anchor with tension in band",
+      "Press hands straight out, resisting rotation",
+      "Hold for 2-3 seconds, return to chest, and repeat"
+    ],
+    "primaryMuscles": ["abs", "obliques"],
+    "secondaryMuscles": ["shoulders", "glutes"],
+    "muscleEducation": "The Pallof press trains core stability in a way that transfers directly to everyday life and sports. It teaches your core to resist unwanted rotation, which protects your spine during lifting and rotational activities.",
+    "difficulty": "intermediate",
+    "equipment": "Medium Resistance Band",
+    "imageUrl": "exercises/band-pallof-press.png"
+  }
+]

@@ -1,0 +1,452 @@
+[
+  {
+    "id": "protein-oatmeal",
+    "name": "Protein-Packed Oatmeal Bowl",
+    "mealType": "breakfast",
+    "ingredients": [
+      "1 cup rolled oats",
+      "1 scoop vanilla protein powder",
+      "1 tablespoon almond butter",
+      "1/2 banana, sliced",
+      "1 tablespoon honey",
+      "1/4 cup blueberries",
+      "Pinch of cinnamon"
+    ],
+    "instructions": [
+      "Cook oats according to package directions with water or milk",
+      "While still hot, stir in protein powder until fully combined",
+      "Top with sliced banana, blueberries, and almond butter",
+      "Drizzle with honey and sprinkle cinnamon on top",
+      "Serve immediately while warm"
+    ],
+    "nutrition": {
+      "calories": 485,
+      "protein": 32,
+      "carbs": 62,
+      "fats": 14,
+      "fiber": 8
+    },
+    "educationTip": "Oats are a complex carbohydrate that provides sustained energy throughout your morning. The beta-glucan fiber in oats helps maintain steady blood sugar levels and keeps you feeling full longer.",
+    "imageUrl": "meals/protein-oatmeal.png",
+    "goal": "muscle-gain"
+  },
+  {
+    "id": "egg-veggie-scramble",
+    "name": "Veggie Egg Scramble",
+    "mealType": "breakfast",
+    "ingredients": [
+      "3 whole eggs",
+      "2 egg whites",
+      "1/2 cup spinach",
+      "1/4 cup diced bell peppers",
+      "2 tablespoons feta cheese",
+      "1 slice whole wheat toast",
+      "1 teaspoon olive oil"
+    ],
+    "instructions": [
+      "Heat olive oil in a non-stick pan over medium heat",
+      "Saute bell peppers for 2 minutes until slightly soft",
+      "Add spinach and cook until wilted",
+      "Pour in beaten eggs and egg whites, scramble gently",
+      "Top with feta cheese and serve with toast"
+    ],
+    "nutrition": {
+      "calories": 365,
+      "protein": 28,
+      "carbs": 18,
+      "fats": 20,
+      "fiber": 3
+    },
+    "educationTip": "Eggs are one of the most bioavailable protein sources, meaning your body can use almost all of the protein they contain. The yolks contain essential vitamins A, D, E, and K.",
+    "imageUrl": "meals/egg-scramble.png",
+    "goal": "fat-loss"
+  },
+  {
+    "id": "greek-yogurt-parfait",
+    "name": "Greek Yogurt Power Parfait",
+    "mealType": "breakfast",
+    "ingredients": [
+      "1.5 cups plain Greek yogurt",
+      "1/4 cup granola",
+      "1/2 cup mixed berries",
+      "1 tablespoon chia seeds",
+      "1 tablespoon honey"
+    ],
+    "instructions": [
+      "Layer half the yogurt in a glass or bowl",
+      "Add half the berries and granola",
+      "Repeat with remaining yogurt, berries, and granola",
+      "Top with chia seeds and drizzle with honey",
+      "Eat immediately or refrigerate for up to 2 hours"
+    ],
+    "nutrition": {
+      "calories": 420,
+      "protein": 30,
+      "carbs": 48,
+      "fats": 12,
+      "fiber": 6
+    },
+    "educationTip": "Greek yogurt has nearly double the protein of regular yogurt. The probiotics in yogurt support gut health, which research shows is connected to immune function and even mood regulation.",
+    "imageUrl": "meals/yogurt-parfait.png",
+    "goal": "maintenance"
+  },
+  {
+    "id": "grilled-chicken-quinoa",
+    "name": "Grilled Chicken Quinoa Bowl",
+    "mealType": "lunch",
+    "ingredients": [
+      "6 oz grilled chicken breast",
+      "1 cup cooked quinoa",
+      "1 cup mixed greens",
+      "1/2 avocado, sliced",
+      "1/4 cup cherry tomatoes",
+      "2 tablespoons olive oil dressing",
+      "Salt, pepper, and lemon juice"
+    ],
+    "instructions": [
+      "Season chicken breast with salt, pepper, and cook on grill",
+      "Cook quinoa according to package directions",
+      "Arrange mixed greens in a bowl as base",
+      "Top with quinoa, sliced chicken, avocado, and tomatoes",
+      "Drizzle with olive oil dressing and lemon juice"
+    ],
+    "nutrition": {
+      "calories": 580,
+      "protein": 48,
+      "carbs": 38,
+      "fats": 26,
+      "fiber": 9
+    },
+    "educationTip": "Quinoa is a complete protein, containing all nine essential amino acids. This makes it an excellent grain choice for muscle building, especially when combined with animal protein like chicken.",
+    "imageUrl": "meals/chicken-quinoa.png",
+    "goal": "muscle-gain"
+  },
+  {
+    "id": "turkey-lettuce-wraps",
+    "name": "Asian Turkey Lettuce Wraps",
+    "mealType": "lunch",
+    "ingredients": [
+      "8 oz ground turkey (93% lean)",
+      "8 butter lettuce leaves",
+      "1/4 cup water chestnuts, diced",
+      "2 tablespoons low-sodium soy sauce",
+      "1 teaspoon sesame oil",
+      "1/4 cup shredded carrots",
+      "Green onions for garnish"
+    ],
+    "instructions": [
+      "Cook ground turkey in a pan until browned",
+      "Add soy sauce, sesame oil, and water chestnuts",
+      "Cook for 2-3 more minutes until heated through",
+      "Spoon mixture into lettuce leaves",
+      "Top with shredded carrots and green onions"
+    ],
+    "nutrition": {
+      "calories": 320,
+      "protein": 42,
+      "carbs": 12,
+      "fats": 12,
+      "fiber": 2
+    },
+    "educationTip": "Using lettuce instead of tortillas significantly reduces carbohydrate intake while still providing a satisfying wrap experience. This is a great strategy for managing calorie intake without feeling deprived.",
+    "imageUrl": "meals/turkey-wraps.png",
+    "goal": "fat-loss"
+  },
+  {
+    "id": "mediterranean-bowl",
+    "name": "Mediterranean Grain Bowl",
+    "mealType": "lunch",
+    "ingredients": [
+      "1 cup cooked farro",
+      "4 oz grilled lamb or chicken",
+      "1/4 cup hummus",
+      "1/4 cup cucumber, diced",
+      "1/4 cup cherry tomatoes",
+      "2 tablespoons feta cheese",
+      "Tzatziki sauce"
+    ],
+    "instructions": [
+      "Cook farro according to package directions",
+      "Grill protein of choice with Mediterranean spices",
+      "Arrange farro in bowl with hummus on side",
+      "Top with sliced protein, cucumber, and tomatoes",
+      "Add feta cheese and drizzle with tzatziki"
+    ],
+    "nutrition": {
+      "calories": 520,
+      "protein": 35,
+      "carbs": 52,
+      "fats": 18,
+      "fiber": 8
+    },
+    "educationTip": "The Mediterranean diet is associated with reduced inflammation and improved heart health. The combination of olive oil, whole grains, and lean proteins provides a balanced macro profile.",
+    "imageUrl": "meals/mediterranean-bowl.png",
+    "goal": "maintenance"
+  },
+  {
+    "id": "salmon-sweet-potato",
+    "name": "Baked Salmon with Sweet Potato",
+    "mealType": "dinner",
+    "ingredients": [
+      "6 oz Atlantic salmon fillet",
+      "1 medium sweet potato",
+      "1 cup steamed broccoli",
+      "1 tablespoon olive oil",
+      "Lemon, garlic, dill",
+      "Salt and pepper to taste"
+    ],
+    "instructions": [
+      "Preheat oven to 400F (200C)",
+      "Pierce sweet potato and microwave for 5 minutes, then bake 20 min",
+      "Season salmon with olive oil, garlic, dill, salt, and pepper",
+      "Bake salmon for 12-15 minutes until flaky",
+      "Steam broccoli and serve alongside salmon and sweet potato"
+    ],
+    "nutrition": {
+      "calories": 545,
+      "protein": 42,
+      "carbs": 35,
+      "fats": 26,
+      "fiber": 6
+    },
+    "educationTip": "Salmon is rich in omega-3 fatty acids, which reduce inflammation, support brain health, and aid muscle recovery. Aim for fatty fish 2-3 times per week for optimal benefits.",
+    "imageUrl": "meals/salmon-sweet-potato.png",
+    "goal": "muscle-gain"
+  },
+  {
+    "id": "stir-fry-shrimp",
+    "name": "Garlic Shrimp Stir-Fry",
+    "mealType": "dinner",
+    "ingredients": [
+      "8 oz large shrimp, peeled",
+      "2 cups mixed stir-fry vegetables",
+      "2 cloves garlic, minced",
+      "1 tablespoon low-sodium soy sauce",
+      "1 teaspoon sesame oil",
+      "1/2 cup cauliflower rice"
+    ],
+    "instructions": [
+      "Heat sesame oil in wok or large pan over high heat",
+      "Add garlic and cook 30 seconds until fragrant",
+      "Add shrimp and cook 2-3 minutes per side",
+      "Add vegetables and soy sauce, stir-fry 4-5 minutes",
+      "Serve over cauliflower rice"
+    ],
+    "nutrition": {
+      "calories": 285,
+      "protein": 38,
+      "carbs": 14,
+      "fats": 9,
+      "fiber": 4
+    },
+    "educationTip": "Shrimp is extremely low in calories yet high in protein. Using cauliflower rice instead of regular rice saves about 150 calories while adding extra vegetables to your meal.",
+    "imageUrl": "meals/shrimp-stir-fry.png",
+    "goal": "fat-loss"
+  },
+  {
+    "id": "chicken-pasta-primavera",
+    "name": "Chicken Pasta Primavera",
+    "mealType": "dinner",
+    "ingredients": [
+      "5 oz chicken breast, grilled and sliced",
+      "1.5 cups whole wheat penne",
+      "1 cup mixed vegetables (zucchini, peppers, onions)",
+      "1/4 cup marinara sauce",
+      "2 tablespoons parmesan cheese",
+      "Fresh basil"
+    ],
+    "instructions": [
+      "Cook pasta according to package directions",
+      "Grill chicken breast and slice into strips",
+      "Saute vegetables in a pan with a little olive oil",
+      "Toss pasta with marinara sauce and vegetables",
+      "Top with chicken, parmesan, and fresh basil"
+    ],
+    "nutrition": {
+      "calories": 510,
+      "protein": 38,
+      "carbs": 58,
+      "fats": 14,
+      "fiber": 8
+    },
+    "educationTip": "Whole wheat pasta has three times more fiber than regular pasta. Fiber slows digestion, helping you feel full longer and preventing blood sugar spikes after meals.",
+    "imageUrl": "meals/chicken-pasta.png",
+    "goal": "maintenance"
+  },
+  {
+    "id": "protein-shake",
+    "name": "Post-Workout Protein Shake",
+    "mealType": "snack",
+    "ingredients": [
+      "1.5 scoops whey protein",
+      "1 medium banana",
+      "1 tablespoon peanut butter",
+      "1 cup unsweetened almond milk",
+      "1/2 cup ice",
+      "Pinch of cinnamon"
+    ],
+    "instructions": [
+      "Add almond milk to blender first",
+      "Add protein powder, banana, and peanut butter",
+      "Add ice and cinnamon",
+      "Blend until smooth, about 30 seconds",
+      "Consume within 30 minutes of workout"
+    ],
+    "nutrition": {
+      "calories": 385,
+      "protein": 40,
+      "carbs": 32,
+      "fats": 12,
+      "fiber": 4
+    },
+    "educationTip": "Consuming protein within 30-60 minutes after exercise optimizes muscle protein synthesis. The combination of fast-digesting whey protein and carbs from banana helps refuel muscles quickly.",
+    "imageUrl": "meals/protein-shake.png",
+    "goal": "muscle-gain"
+  },
+  {
+    "id": "veggie-hummus-plate",
+    "name": "Veggie and Hummus Plate",
+    "mealType": "snack",
+    "ingredients": [
+      "1/3 cup hummus",
+      "1 cup raw vegetables (carrots, celery, cucumber, bell peppers)",
+      "10 whole grain crackers",
+      "Optional: olives or cherry tomatoes"
+    ],
+    "instructions": [
+      "Portion hummus into a small bowl",
+      "Cut vegetables into sticks or slices",
+      "Arrange vegetables and crackers around hummus",
+      "Add olives or tomatoes if desired",
+      "Dip and enjoy!"
+    ],
+    "nutrition": {
+      "calories": 245,
+      "protein": 8,
+      "carbs": 28,
+      "fats": 12,
+      "fiber": 6
+    },
+    "educationTip": "Hummus is made from chickpeas, which provide both protein and fiber. This combination keeps you satisfied between meals while providing steady energy without blood sugar spikes.",
+    "imageUrl": "meals/hummus-plate.png",
+    "goal": "fat-loss"
+  },
+  {
+    "id": "apple-almond-butter",
+    "name": "Apple Slices with Almond Butter",
+    "mealType": "snack",
+    "ingredients": [
+      "1 medium apple, sliced",
+      "2 tablespoons almond butter",
+      "1 teaspoon honey (optional)",
+      "Sprinkle of cinnamon"
+    ],
+    "instructions": [
+      "Wash and slice apple into wedges",
+      "Arrange on a plate",
+      "Serve with almond butter for dipping",
+      "Drizzle honey and cinnamon if desired"
+    ],
+    "nutrition": {
+      "calories": 290,
+      "protein": 6,
+      "carbs": 32,
+      "fats": 16,
+      "fiber": 6
+    },
+    "educationTip": "The combination of natural sugars from the apple and healthy fats from almond butter provides quick energy that lasts. This is an ideal pre-workout snack eaten 30-60 minutes before exercise.",
+    "imageUrl": "meals/apple-almond.png",
+    "goal": "maintenance"
+  },
+  {
+    "id": "beef-rice-bowl",
+    "name": "Korean Beef Rice Bowl",
+    "mealType": "dinner",
+    "ingredients": [
+      "6 oz lean ground beef",
+      "1 cup brown rice",
+      "1 cup steamed vegetables (carrots, broccoli)",
+      "2 tablespoons low-sodium soy sauce",
+      "1 teaspoon sesame oil",
+      "1 fried egg",
+      "Green onions and sesame seeds"
+    ],
+    "instructions": [
+      "Cook brown rice according to package directions",
+      "Brown ground beef in a pan, drain excess fat",
+      "Add soy sauce and sesame oil to beef",
+      "Steam vegetables until tender-crisp",
+      "Assemble bowl with rice, beef, vegetables, and fried egg"
+    ],
+    "nutrition": {
+      "calories": 620,
+      "protein": 45,
+      "carbs": 52,
+      "fats": 24,
+      "fiber": 5
+    },
+    "educationTip": "Lean ground beef is an excellent source of iron, zinc, and B12 - nutrients that are crucial for energy production and immune function. Choose 90% lean or higher for the best protein-to-fat ratio.",
+    "imageUrl": "meals/beef-bowl.png",
+    "goal": "muscle-gain"
+  },
+  {
+    "id": "tuna-salad",
+    "name": "Mediterranean Tuna Salad",
+    "mealType": "lunch",
+    "ingredients": [
+      "1 can (5 oz) tuna in water, drained",
+      "3 cups mixed greens",
+      "1/4 cup chickpeas",
+      "1/4 cup cucumber, diced",
+      "2 tablespoons olive oil",
+      "1 tablespoon lemon juice",
+      "Kalamata olives and feta"
+    ],
+    "instructions": [
+      "Drain tuna and flake into a bowl",
+      "Arrange mixed greens on a large plate",
+      "Top with tuna, chickpeas, cucumber, olives, and feta",
+      "Whisk olive oil and lemon juice for dressing",
+      "Drizzle dressing over salad and serve"
+    ],
+    "nutrition": {
+      "calories": 340,
+      "protein": 35,
+      "carbs": 16,
+      "fats": 16,
+      "fiber": 5
+    },
+    "educationTip": "Canned tuna is one of the most affordable protein sources available. It's also rich in selenium, an antioxidant that supports thyroid function and helps protect cells from damage.",
+    "imageUrl": "meals/tuna-salad.png",
+    "goal": "fat-loss"
+  },
+  {
+    "id": "cottage-cheese-bowl",
+    "name": "Cottage Cheese Protein Bowl",
+    "mealType": "snack",
+    "ingredients": [
+      "1 cup low-fat cottage cheese",
+      "1/2 cup pineapple chunks",
+      "1 tablespoon honey",
+      "2 tablespoons sliced almonds",
+      "Pinch of cinnamon"
+    ],
+    "instructions": [
+      "Add cottage cheese to a bowl",
+      "Top with pineapple chunks",
+      "Sprinkle with sliced almonds",
+      "Drizzle with honey and cinnamon",
+      "Enjoy immediately"
+    ],
+    "nutrition": {
+      "calories": 295,
+      "protein": 28,
+      "carbs": 28,
+      "fats": 8,
+      "fiber": 2
+    },
+    "educationTip": "Cottage cheese is rich in casein protein, which digests slowly over several hours. This makes it an excellent bedtime snack for providing amino acids to muscles during sleep.",
+    "imageUrl": "meals/cottage-cheese.png",
+    "goal": "muscle-gain"
+  }
+]
