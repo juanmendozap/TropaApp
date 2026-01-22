@@ -165,50 +165,54 @@ const LoginScreen: React.FC<Props> = ({ navigation }) => {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: '#1a1a2e',
+    backgroundColor: '#0a0a0f',
   },
   scrollContent: {
     flexGrow: 1,
     justifyContent: 'center',
-    padding: 20,
+    padding: 24,
   },
   surface: {
-    padding: 24,
-    borderRadius: 16,
-    backgroundColor: '#ffffff',
+    padding: 32,
+    borderRadius: 20,
+    backgroundColor: '#12121a',
+    borderWidth: 1,
+    borderColor: '#1f1f2e',
   },
   logoContainer: {
     alignItems: 'center',
-    marginBottom: 16,
+    marginBottom: 24,
   },
   logo: {
-    width: 80,
-    height: 80,
-    borderRadius: 12,
+    width: 100,
+    height: 100,
+    borderRadius: 16,
   },
   title: {
     textAlign: 'center',
     fontWeight: 'bold',
-    color: '#1a1a2e',
+    color: '#ffffff',
     marginBottom: 8,
+    letterSpacing: 2,
   },
   subtitle: {
     textAlign: 'center',
-    color: '#666',
+    color: '#8a8a8a',
     marginBottom: 32,
   },
   form: {
     gap: 8,
   },
   input: {
-    backgroundColor: '#ffffff',
+    backgroundColor: '#1a1a24',
   },
   button: {
-    marginTop: 16,
-    borderRadius: 8,
+    marginTop: 20,
+    borderRadius: 12,
+    backgroundColor: '#1b5299',
   },
   buttonContent: {
-    paddingVertical: 8,
+    paddingVertical: 10,
   },
   errorText: {
     textAlign: 'center',
@@ -217,7 +221,7 @@ const styles = StyleSheet.create({
     flexDirection: 'row',
     justifyContent: 'center',
     alignItems: 'center',
-    marginTop: 16,
+    marginTop: 20,
   },
 });
 

@@ -257,26 +257,26 @@ const MealPlanScreen: React.FC<Props> = ({ navigation }) => {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: '#f5f5f5',
+    backgroundColor: '#0a0a0f',
   },
   loadingContainer: {
     flex: 1,
     justifyContent: 'center',
     alignItems: 'center',
-    backgroundColor: '#f5f5f5',
+    backgroundColor: '#0a0a0f',
   },
   loadingText: {
     marginTop: 16,
-    color: '#666',
+    color: '#8a8a8a',
   },
   filterSection: {
     padding: 16,
-    backgroundColor: '#fff',
+    backgroundColor: '#12121a',
     marginBottom: 2,
   },
   filterLabel: {
     marginBottom: 12,
-    color: '#666',
+    color: '#8a8a8a',
   },
   chipContainer: {
     flexDirection: 'row',
@@ -287,22 +287,22 @@ const styles = StyleSheet.create({
     marginRight: 4,
   },
   muscleChip: {
-    backgroundColor: '#e3f2fd',
+    backgroundColor: 'rgba(27, 82, 153, 0.3)',
   },
   fatLossChip: {
-    backgroundColor: '#fff3e0',
+    backgroundColor: 'rgba(230, 57, 70, 0.3)',
   },
   maintenanceChip: {
-    backgroundColor: '#e8f5e9',
+    backgroundColor: 'rgba(34, 197, 94, 0.3)',
   },
   nutritionSummary: {
     padding: 16,
-    backgroundColor: '#fff',
+    backgroundColor: '#12121a',
     marginBottom: 8,
   },
   nutritionTitle: {
     fontWeight: 'bold',
-    color: '#1a1a2e',
+    color: '#ffffff',
     marginBottom: 16,
   },
   nutritionGrid: {
@@ -314,10 +314,10 @@ const styles = StyleSheet.create({
   },
   nutritionValue: {
     fontWeight: 'bold',
-    color: '#1a1a2e',
+    color: '#ffffff',
   },
   nutritionLabel: {
-    color: '#666',
+    color: '#8a8a8a',
     marginTop: 4,
   },
   mealsSection: {
@@ -328,11 +328,11 @@ const styles = StyleSheet.create({
     paddingVertical: 48,
   },
   emptyText: {
-    color: '#666',
+    color: '#8a8a8a',
     marginBottom: 8,
   },
   emptySubtext: {
-    color: '#999',
+    color: '#666',
   },
   bottomPadding: {
     height: 32,

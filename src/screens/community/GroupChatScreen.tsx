@@ -257,31 +257,31 @@ const GroupChatScreen: React.FC = () => {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: '#f5f5f5',
+    backgroundColor: '#0a0a0f',
   },
   loadingContainer: {
     flex: 1,
     justifyContent: 'center',
     alignItems: 'center',
-    backgroundColor: '#f5f5f5',
+    backgroundColor: '#0a0a0f',
   },
   loadingText: {
     marginTop: 16,
-    color: '#666',
+    color: '#8a8a8a',
   },
   header: {
-    backgroundColor: '#fff',
+    backgroundColor: '#12121a',
     paddingHorizontal: 16,
     paddingVertical: 12,
     borderBottomWidth: 1,
-    borderBottomColor: '#e0e0e0',
+    borderBottomColor: '#1f1f2e',
   },
   headerContent: {
     flexDirection: 'row',
     alignItems: 'center',
   },
   groupAvatar: {
-    backgroundColor: '#1976d2',
+    backgroundColor: '#1b5299',
   },
   headerText: {
     marginLeft: 12,
@@ -294,18 +294,18 @@ const styles = StyleSheet.create({
   },
   headerTitle: {
     fontWeight: 'bold',
-    color: '#1a1a2e',
+    color: '#ffffff',
   },
   demoBadge: {
-    backgroundColor: '#fff3e0',
+    backgroundColor: 'rgba(230, 57, 70, 0.2)',
     height: 22,
   },
   demoBadgeText: {
     fontSize: 10,
-    color: '#f57c00',
+    color: '#e63946',
   },
   headerSubtitle: {
-    color: '#666',
+    color: '#8a8a8a',
   },
   messagesList: {
     padding: 16,
@@ -318,24 +318,24 @@ const styles = StyleSheet.create({
     paddingVertical: 64,
   },
   emptyIcon: {
-    backgroundColor: '#e0e0e0',
+    backgroundColor: '#1f1f2e',
     marginBottom: 16,
   },
   emptyText: {
-    color: '#666',
+    color: '#8a8a8a',
     marginBottom: 8,
   },
   emptySubtext: {
-    color: '#999',
+    color: '#666',
   },
   inputContainer: {
     padding: 12,
-    backgroundColor: '#fff',
+    backgroundColor: '#12121a',
     borderTopWidth: 1,
-    borderTopColor: '#e0e0e0',
+    borderTopColor: '#1f1f2e',
   },
   input: {
-    backgroundColor: '#fff',
+    backgroundColor: '#1a1a24',
     maxHeight: 100,
   },
   inputOutline: {

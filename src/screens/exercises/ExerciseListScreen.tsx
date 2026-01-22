@@ -195,33 +195,33 @@ const ExerciseListScreen: React.FC<Props> = ({ navigation }) => {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: '#f5f5f5',
+    backgroundColor: '#0a0a0f',
   },
   loadingContainer: {
     flex: 1,
     justifyContent: 'center',
     alignItems: 'center',
-    backgroundColor: '#f5f5f5',
+    backgroundColor: '#0a0a0f',
   },
   loadingText: {
     marginTop: 16,
-    color: '#666',
+    color: '#8a8a8a',
   },
   searchContainer: {
     padding: 16,
-    backgroundColor: '#fff',
+    backgroundColor: '#12121a',
   },
   searchBar: {
-    backgroundColor: '#f5f5f5',
+    backgroundColor: '#1a1a24',
   },
   filterSection: {
     paddingHorizontal: 16,
     paddingVertical: 8,
-    backgroundColor: '#fff',
+    backgroundColor: '#12121a',
   },
   filterLabel: {
     marginBottom: 8,
-    color: '#666',
+    color: '#8a8a8a',
   },
   chipContainer: {
     flexDirection: 'row',
@@ -234,10 +234,10 @@ const styles = StyleSheet.create({
   resultsText: {
     paddingHorizontal: 16,
     paddingVertical: 8,
-    color: '#666',
-    backgroundColor: '#fff',
+    color: '#8a8a8a',
+    backgroundColor: '#12121a',
     borderBottomWidth: 1,
-    borderBottomColor: '#e0e0e0',
+    borderBottomColor: '#1f1f2e',
   },
   listContent: {
     padding: 16,
@@ -248,11 +248,11 @@ const styles = StyleSheet.create({
     paddingVertical: 48,
   },
   emptyText: {
-    color: '#666',
+    color: '#8a8a8a',
     marginBottom: 8,
   },
   emptySubtext: {
-    color: '#999',
+    color: '#666',
   },
 });
 

@@ -27,17 +27,31 @@ import MealPlanScreen from './src/screens/meals/MealPlanScreen';
 import MealDetailScreen from './src/screens/meals/MealDetailScreen';
 import GroupChatScreen from './src/screens/community/GroupChatScreen';
 
+// TROPA Brand Colors
+const TROPA_COLORS = {
+  primary: '#1b5299',      // TROPA Blue
+  secondary: '#e63946',    // Boxing Red accent
+  dark: '#0a0a0f',         // Deep dark background
+  darkSurface: '#12121a',  // Slightly lighter dark
+  cardBg: '#1a1a24',       // Card background
+  white: '#ffffff',
+  lightGray: '#e5e5e5',
+  gray: '#8a8a8a',
+  success: '#22c55e',
+  warning: '#f59e0b',
+};
+
 // Custom Theme
 const theme = {
   ...MD3LightTheme,
   colors: {
     ...MD3LightTheme.colors,
-    primary: '#1976d2',
-    secondary: '#f57c00',
-    tertiary: '#388e3c',
-    background: '#f5f5f5',
-    surface: '#ffffff',
-    error: '#d32f2f',
+    primary: TROPA_COLORS.primary,
+    secondary: TROPA_COLORS.secondary,
+    tertiary: TROPA_COLORS.success,
+    background: TROPA_COLORS.dark,
+    surface: TROPA_COLORS.darkSurface,
+    error: '#ef4444',
   },
 };
 
@@ -52,12 +66,12 @@ const TabNavigator: React.FC = () => {
   return (
     <Tab.Navigator
       screenOptions={{
-        tabBarActiveTintColor: '#1976d2',
-        tabBarInactiveTintColor: '#666',
+        tabBarActiveTintColor: TROPA_COLORS.primary,
+        tabBarInactiveTintColor: TROPA_COLORS.gray,
         tabBarStyle: {
-          backgroundColor: '#fff',
+          backgroundColor: TROPA_COLORS.darkSurface,
           borderTopWidth: 1,
-          borderTopColor: '#e0e0e0',
+          borderTopColor: '#1f1f2e',
           paddingTop: 8,
           paddingBottom: 8,
           height: 60,
@@ -67,9 +81,9 @@ const TabNavigator: React.FC = () => {
           marginTop: 4,
         },
         headerStyle: {
-          backgroundColor: '#1976d2',
+          backgroundColor: TROPA_COLORS.dark,
         },
-        headerTintColor: '#fff',
+        headerTintColor: TROPA_COLORS.white,
         headerTitleStyle: {
           fontWeight: 'bold',
         },
@@ -131,9 +145,9 @@ const HomeNavigator: React.FC = () => {
     <HomeStack.Navigator
       screenOptions={{
         headerStyle: {
-          backgroundColor: '#1976d2',
+          backgroundColor: TROPA_COLORS.dark,
         },
-        headerTintColor: '#fff',
+        headerTintColor: TROPA_COLORS.white,
         headerTitleStyle: {
           fontWeight: 'bold',
         },
@@ -181,9 +195,9 @@ const ExerciseNavigator: React.FC = () => {
     <ExerciseStack.Navigator
       screenOptions={{
         headerStyle: {
-          backgroundColor: '#1976d2',
+          backgroundColor: TROPA_COLORS.dark,
         },
-        headerTintColor: '#fff',
+        headerTintColor: TROPA_COLORS.white,
         headerTitleStyle: {
           fontWeight: 'bold',
         },
@@ -211,9 +225,9 @@ const MealNavigator: React.FC = () => {
     <MealStack.Navigator
       screenOptions={{
         headerStyle: {
-          backgroundColor: '#1976d2',
+          backgroundColor: TROPA_COLORS.dark,
         },
-        headerTintColor: '#fff',
+        headerTintColor: TROPA_COLORS.white,
         headerTitleStyle: {
           fontWeight: 'bold',
         },
@@ -251,7 +265,7 @@ const AuthNavigator: React.FC = () => {
 const LoadingScreen: React.FC = () => {
   return (
     <View style={styles.loadingContainer}>
-      <ActivityIndicator size="large" color="#1976d2" />
+      <ActivityIndicator size="large" color={TROPA_COLORS.primary} />
     </View>
   );
 };
@@ -292,6 +306,6 @@ const styles = StyleSheet.create({
     flex: 1,
     justifyContent: 'center',
     alignItems: 'center',
-    backgroundColor: '#f5f5f5',
+    backgroundColor: '#0a0a0f',
   },
 });

@@ -95,8 +95,8 @@ const HomeScreen: React.FC<Props> = ({ navigation }) => {
               <Avatar.Icon
                 size={56}
                 icon="dumbbell"
-                style={{ backgroundColor: '#e3f2fd' }}
-                color="#1976d2"
+                style={{ backgroundColor: 'rgba(27, 82, 153, 0.2)' }}
+                color="#1b5299"
               />
             </View>
             <View style={styles.cardText}>
@@ -117,8 +117,8 @@ const HomeScreen: React.FC<Props> = ({ navigation }) => {
               <Avatar.Icon
                 size={56}
                 icon="food-apple"
-                style={{ backgroundColor: '#e8f5e9' }}
-                color="#388e3c"
+                style={{ backgroundColor: 'rgba(34, 197, 94, 0.2)' }}
+                color="#22c55e"
               />
             </View>
             <View style={styles.cardText}>
@@ -139,8 +139,8 @@ const HomeScreen: React.FC<Props> = ({ navigation }) => {
               <Avatar.Icon
                 size={56}
                 icon="account-group"
-                style={{ backgroundColor: '#fff3e0' }}
-                color="#f57c00"
+                style={{ backgroundColor: 'rgba(230, 57, 70, 0.2)' }}
+                color="#e63946"
               />
             </View>
             <View style={styles.cardText}>
@@ -166,14 +166,14 @@ const HomeScreen: React.FC<Props> = ({ navigation }) => {
             style={styles.categoryCard}
             onPress={() => navigation.navigate('ExerciseList')}
           >
-            <Surface style={[styles.categoryContent, { backgroundColor: '#e3f2fd' }]} elevation={0}>
+            <Surface style={[styles.categoryContent, { backgroundColor: 'rgba(27, 82, 153, 0.15)' }]} elevation={0}>
               <Avatar.Icon
                 size={48}
                 icon="arm-flex"
                 style={{ backgroundColor: 'transparent' }}
-                color="#1976d2"
+                color="#1b5299"
               />
-              <Text variant="labelLarge" style={[styles.categoryLabel, { color: '#1976d2' }]}>
+              <Text variant="labelLarge" style={[styles.categoryLabel, { color: '#1b5299' }]}>
                 {t.home.resistanceBands}
               </Text>
               <Text variant="bodySmall" style={styles.categoryCount}>
@@ -186,14 +186,14 @@ const HomeScreen: React.FC<Props> = ({ navigation }) => {
             style={styles.categoryCard}
             onPress={() => navigation.navigate('ExerciseList')}
           >
-            <Surface style={[styles.categoryContent, { backgroundColor: '#fce4ec' }]} elevation={0}>
+            <Surface style={[styles.categoryContent, { backgroundColor: 'rgba(230, 57, 70, 0.15)' }]} elevation={0}>
               <Avatar.Icon
                 size={48}
                 icon="boxing-glove"
                 style={{ backgroundColor: 'transparent' }}
-                color="#c2185b"
+                color="#e63946"
               />
-              <Text variant="labelLarge" style={[styles.categoryLabel, { color: '#c2185b' }]}>
+              <Text variant="labelLarge" style={[styles.categoryLabel, { color: '#e63946' }]}>
                 {t.home.boxing}
               </Text>
               <Text variant="bodySmall" style={styles.categoryCount}>
@@ -222,10 +222,10 @@ const HomeScreen: React.FC<Props> = ({ navigation }) => {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: '#f5f5f5',
+    backgroundColor: '#0a0a0f',
   },
   header: {
-    backgroundColor: '#1976d2',
+    backgroundColor: '#1b5299',
     padding: 20,
     paddingTop: 48,
     paddingBottom: 24,
@@ -261,15 +261,17 @@ const styles = StyleSheet.create({
     flex: 1,
     padding: 16,
     borderRadius: 16,
-    backgroundColor: '#fff',
+    backgroundColor: '#12121a',
     alignItems: 'center',
+    borderWidth: 1,
+    borderColor: '#1f1f2e',
   },
   statValue: {
     fontWeight: 'bold',
-    color: '#1a1a2e',
+    color: '#ffffff',
   },
   statLabel: {
-    color: '#666',
+    color: '#8a8a8a',
     marginTop: 4,
   },
   section: {
@@ -278,13 +280,15 @@ const styles = StyleSheet.create({
   },
   sectionTitle: {
     fontWeight: 'bold',
-    color: '#1a1a2e',
+    color: '#ffffff',
     marginBottom: 16,
   },
   featureCard: {
     marginBottom: 12,
     borderRadius: 16,
-    backgroundColor: '#fff',
+    backgroundColor: '#12121a',
+    borderWidth: 1,
+    borderColor: '#1f1f2e',
   },
   cardContent: {
     flexDirection: 'row',
@@ -299,11 +303,11 @@ const styles = StyleSheet.create({
   },
   cardTitle: {
     fontWeight: '600',
-    color: '#1a1a2e',
+    color: '#ffffff',
     marginBottom: 4,
   },
   cardDescription: {
-    color: '#666',
+    color: '#8a8a8a',
   },
   categoriesGrid: {
     flexDirection: 'row',
@@ -316,6 +320,8 @@ const styles = StyleSheet.create({
     padding: 16,
     borderRadius: 16,
     alignItems: 'center',
+    borderWidth: 1,
+    borderColor: '#1f1f2e',
   },
   categoryLabel: {
     fontWeight: '600',
@@ -323,14 +329,14 @@ const styles = StyleSheet.create({
     textAlign: 'center',
   },
   categoryCount: {
-    color: '#666',
+    color: '#8a8a8a',
     marginTop: 4,
   },
   quoteCard: {
     margin: 16,
     padding: 20,
     borderRadius: 16,
-    backgroundColor: '#1a1a2e',
+    backgroundColor: '#1b5299',
   },
   quoteText: {
     color: '#fff',
@@ -339,7 +345,7 @@ const styles = StyleSheet.create({
     lineHeight: 24,
   },
   quoteAuthor: {
-    color: 'rgba(255,255,255,0.6)',
+    color: 'rgba(255,255,255,0.7)',
     textAlign: 'center',
     marginTop: 8,
   },
